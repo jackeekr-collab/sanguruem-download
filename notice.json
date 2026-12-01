@@ -8,5 +8,32 @@
       "body": "산구름 앱이 업데이트 되었습니다. 늘 안전한 산행 하세요.",
       "url": "https://jackeekr-collab.github.io/sanguruem-download/"
     }
+  ],
+  "news": [
+    {
+      "date": "12/01",
+      "title": "🔥 가을철 산불조심기간: 국립공원 탐방로 148곳 통제 (12/15까지)",
+      "url": "https://www.knps.or.kr/portal/main.do"
+    },
+    {
+      "date": "12/01",
+      "title": "🚫 산림청 입산통제구역·등산로 폐쇄 확인 (12/15까지)",
+      "url": "https://m.korea.kr/multi/visualNewsView.do?newsId=148974748"
+    },
+    {
+      "date": "12/01",
+      "title": "❄️ 국립공원 겨울철 대설·한파 대책기간 (내년 3/15까지) · 결빙 주의",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789258"
+    },
+    {
+      "date": "11/05",
+      "title": "국립공원공단 탐방로 통제·예약 확인",
+      "url": "https://www.knps.or.kr/portal/main.do"
+    },
+    {
+      "date": "11/05",
+      "title": "산림청 숲나들e 입산통제 확인",
+      "url": "https://hiking.kworks.co.kr/new_intro.aspx"
+    }
   ]
 }
