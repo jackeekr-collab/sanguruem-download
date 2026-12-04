@@ -1,61 +1,38 @@
 {
- "raw_downloaded": 13386,
- "kept": 13381,
+ "raw_downloaded": 14261,
+ "kept": 14246,
  "dropped": {
-  "제외 분류(술집 등)": 5
+  "제외 분류(술집 등)": 15
  },
  "by_kind": {
-  "일식": 509,
-  "한식": 8079,
-  "카페·빵": 3125,
-  "중식": 616,
-  "양식": 666,
-  "기타": 197,
-  "분식·간식": 189
+  "일식": 548,
+  "한식": 8642,
+  "카페·빵": 3265,
+  "중식": 658,
+  "양식": 665,
+  "분식·간식": 258,
+  "기타": 210
  },
- "with_photo": 9368,
+ "with_photo": 9223,
  "photo_type": {
-  "0": 4013,
-  "3": 8578,
-  "1": 790
+  "0": 5023,
+  "3": 8404,
+  "1": 819
  },
- "file_bytes": 1733603,
- "gzip_bytes": 559875,
+ "file_bytes": 1841686,
+ "gzip_bytes": 593067,
  "prefixes": [
   "https://tong.visitkorea.or.kr/cms/resource/",
   "http://tong.visitkorea.or.kr/cms/resource/"
  ],
- "thumb_share": 9370,
+ "thumb_share": 9225,
  "image_probe": [
   {
    "url_scheme": "http",
    "host": "tong.visitkorea.or.kr",
    "which": "thumb",
-   "https": {
-    "status": 200,
-    "type": "image/jpeg",
-    "bytes": 546782
-   },
-   "http": {
-    "status": 200,
-    "type": "image/jpeg",
-    "bytes": 546782
-   }
-  },
-  {
-   "url_scheme": "https",
-   "host": "tong.visitkorea.or.kr",
-   "which": "thumb",
-   "https": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 11793
-   },
-   "http": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 11793
-   }
+   "https": "ERR HTTP Error 404: Not Found",
+   "http": "ERR HTTP Error 404: Not Found"
   },
   {
    "url_scheme": "https",
@@ -70,13 +47,13 @@
    "which": "thumb",
    "https": {
     "status": 200,
-    "type": "image/jpg",
-    "bytes": 43326
+    "type": "image/png",
+    "bytes": 50597
    },
    "http": {
     "status": 200,
-    "type": "image/jpg",
-    "bytes": 43326
+    "type": "image/png",
+    "bytes": 50597
    }
   },
   {
@@ -86,42 +63,12 @@
    "https": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 16052
+    "bytes": 14376
    },
    "http": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 16052
-   }
-  },
-  {
-   "url_scheme": "http",
-   "host": "tong.visitkorea.or.kr",
-   "which": "thumb",
-   "https": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 22967
-   },
-   "http": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 22967
-   }
-  },
-  {
-   "url_scheme": "http",
-   "host": "tong.visitkorea.or.kr",
-   "which": "thumb",
-   "https": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 17325
-   },
-   "http": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 17325
+    "bytes": 14376
    }
   },
   {
@@ -131,12 +78,12 @@
    "https": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 14758
+    "bytes": 20564
    },
    "http": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 14758
+    "bytes": 20564
    }
   },
   {
@@ -146,27 +93,12 @@
    "https": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 24057
+    "bytes": 21041
    },
    "http": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 24057
-   }
-  },
-  {
-   "url_scheme": "http",
-   "host": "tong.visitkorea.or.kr",
-   "which": "thumb",
-   "https": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 18462
-   },
-   "http": {
-    "status": 200,
-    "type": "image/jpg",
-    "bytes": 18462
+    "bytes": 21041
    }
   },
   {
@@ -176,27 +108,87 @@
    "https": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 19454
+    "bytes": 14675
    },
    "http": {
     "status": 200,
     "type": "image/jpg",
-    "bytes": 19454
+    "bytes": 14675
    }
   },
   {
-   "url_scheme": "http",
+   "url_scheme": "https",
    "host": "tong.visitkorea.or.kr",
    "which": "thumb",
    "https": {
     "status": 200,
-    "type": "image/jpeg",
-    "bytes": 165944
+    "type": "image/jpg",
+    "bytes": 19723
    },
    "http": {
     "status": 200,
-    "type": "image/jpeg",
-    "bytes": 165944
+    "type": "image/jpg",
+    "bytes": 19723
+   }
+  },
+  {
+   "url_scheme": "https",
+   "host": "tong.visitkorea.or.kr",
+   "which": "thumb",
+   "https": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 18869
+   },
+   "http": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 18869
+   }
+  },
+  {
+   "url_scheme": "https",
+   "host": "tong.visitkorea.or.kr",
+   "which": "thumb",
+   "https": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 14909
+   },
+   "http": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 14909
+   }
+  },
+  {
+   "url_scheme": "https",
+   "host": "tong.visitkorea.or.kr",
+   "which": "thumb",
+   "https": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 20061
+   },
+   "http": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 20061
+   }
+  },
+  {
+   "url_scheme": "https",
+   "host": "tong.visitkorea.or.kr",
+   "which": "thumb",
+   "https": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 18000
+   },
+   "http": {
+    "status": 200,
+    "type": "image/jpg",
+    "bytes": 18000
    }
   }
  ],
